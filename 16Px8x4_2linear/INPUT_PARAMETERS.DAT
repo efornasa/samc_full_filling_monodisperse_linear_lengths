@@ -1,0 +1,7 @@
+dimension		3
+lattice_side		16 pbc
+lattice_side		8 cbc
+lattice_side		4 cbc
+n_linear_chains		2
+n_dumps			10
+n_steps_per_dump	2560
